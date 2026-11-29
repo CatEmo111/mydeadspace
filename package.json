@@ -1,0 +1,17 @@
+{
+  "name": "deadspace-emo-community",
+  "version": "3.0.0",
+  "private": true,
+  "description": "DEADSPACE - comunidade emo retrô com contas reais, posts, stickers, comunidades e perfis.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "multer": "^2.0.2"
+  }
+}
